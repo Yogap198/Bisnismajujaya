@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maju Jaya - Pembukuan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Maju Jaya - Pembukuan</h1>
+  <button id="logoutBtn" style="display:none;">Logout</button>
+</header>
+
+<main>
+  <!-- Login/Register -->
+  <section id="authSection">
+    <h2>Login / Register</h2>
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+    <button id="loginBtn">Login</button>
+    <button id="registerBtn">Register</button>
+  </section>
+
+  <!-- Transaksi -->
+  <section id="appSection" style="display:none;">
+    <div class="card">
+      <h3>Tambah Transaksi</h3>
+      <select id="type">
+        <option value="Pemasukan">Pemasukan</option>
+        <option value="Pengeluaran">Pengeluaran</option>
+      </select>
+      <input type="text" id="desc" placeholder="Deskripsi">
+      <input type="number" id="amount" placeholder="Jumlah (Rp)">
+      <button id="addTransactionBtn">Simpan</button>
+    </div>
+
+    <div class="card">
+      <h3>Daftar Transaksi</h3>
+      <table id="transactionTable">
+        <thead>
+          <tr>
+            <th>Tanggal</th>
+            <th>Jenis</th>
+            <th>Deskripsi</th>
+            <th>Jumlah</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
